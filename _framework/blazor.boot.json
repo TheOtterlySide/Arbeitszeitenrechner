@@ -7,7 +7,7 @@
   "linkerEnabled": true,
   "resources": {
     "assembly": {
-      "Arbeitszeitenrechner.dll": "sha256-HPmWQYvQStx4cF205pAfYP5F+7P\/kmB6+pPJ\/a2OKbM=",
+      "Arbeitszeitenrechner.dll": "sha256-b4awYAxBqXNLUbMV6a5FBpvObSQlmmq4yMgTuTQ8NJw=",
       "Microsoft.AspNetCore.Antiforgery.dll": "sha256-GzXQF0Q8WFicXkJ3Vhv8lse1qI+cB5+NC8OvMuw3yhA=",
       "Microsoft.AspNetCore.Authentication.Abstractions.dll": "sha256-mbWffX8UxOrsMFJeZNQJZCO1gvTNaClvS0ddrNnAA7U=",
       "Microsoft.AspNetCore.Authentication.Core.dll": "sha256-vMr6y2PtT\/7eMQHQdMXJrNJYhyRl8wWZIMLkpaqCr\/U=",
@@ -95,7 +95,7 @@
       "System.dll": "sha256-ZquLAFA7HyZjk3ejf4qg81\/1sVXy0rChCLSTAqZMXtY=",
       "System.Drawing.dll": "sha256-B4wuwKb8+acY0+Hph7JXrcAKE0l6uj5QT2ltS43dEUc=",
       "System.Drawing.Primitives.dll": "sha256-dSv2ZzA5wpoSz4O5guQTwXrRtDA9fkrF4SCi7FldbrE=",
-      "System.Formats.Asn1.dll": "sha256-snPKS8kmKncn5LZML+btVrvrbrc2XnVc\/P8a\/zDWfCY=",
+      "System.Formats.Asn1.dll": "sha256-XazyrAErdc1gsNR9CIYzutQVttWrn41gayENhtox+Wc=",
       "System.Globalization.dll": "sha256-6zkOELMlhnUw4EBi0pY1X7KkFlBFNgvIYtJVzj5BzP8=",
       "System.IO.Compression.dll": "sha256-I\/ajY\/uEVTPEL+ZMP\/3cI1s78y9V2PWvEGUJYdNISLI=",
       "System.IO.dll": "sha256-NLxcbS6yWj6W+AbpzZUmdMSSXSDUQZm4LaNEDE9lZ6s=",
@@ -130,7 +130,7 @@
       "System.Security.Claims.dll": "sha256-COL7NzMprFOqRIj\/Fi1wjDjNss2LhmomDSn6AC3uMR8=",
       "System.Security.Cryptography.Algorithms.dll": "sha256-+YLX9\/cmNKbWLvpvt0f\/yB+ikjAcDo+tznnn+PqwS4Y=",
       "System.Security.Cryptography.dll": "sha256-a0pcf2M7P6YGw\/CANsgcsX2nzm+p8WXo+nKul8afJXk=",
-      "System.Security.Cryptography.Pkcs.dll": "sha256-NJ6az0q1ZiPbWnqSm1XkrSARAfzvkkAXIyRI9ap8vII=",
+      "System.Security.Cryptography.Pkcs.dll": "sha256-1yYQ12SUh09DfSLhhj\/rDwxGLbWzV3zvVVBRdbRLM8Q=",
       "System.Security.Cryptography.Primitives.dll": "sha256-Qq6Stvw+KUuiMo7+0wFOe+Sy2fYgO\/Q5nihXzSag\/Vk=",
       "System.Security.Cryptography.Xml.dll": "sha256-8eCFogqZNAVlnFxnuBL+PeW+pbLAsJXu+S2+89UHwhc=",
       "System.Security.Principal.Windows.dll": "sha256-1q3H\/Ie+kwAB0Zf48q\/tTIizgifZDW2fKWAbAzApa5g=",
