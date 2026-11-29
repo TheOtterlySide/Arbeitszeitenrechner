@@ -14,6 +14,7 @@
         <PackageReference Include="Microsoft.AspNetCore.Mvc.Localization" Version="2.3.0" />
         <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="2.3.14" />
         <PackageReference Include="Microsoft.Extensions.Localization" Version="9.0.8" />
+        <PackageReference Include="System.Private.Uri" Version="4.3.2" />
         <PackageReference Include="System.Security.Cryptography.Pkcs" Version="8.0.2" />
     </ItemGroup>
 
