@@ -7,7 +7,7 @@
   "linkerEnabled": true,
   "resources": {
     "assembly": {
-      "Arbeitszeitenrechner.dll": "sha256-diAEwSsFk2AjlFQpAjkJcOIbDt+XWkVFhpW3UdLS0mM=",
+      "Arbeitszeitenrechner.dll": "sha256-HPmWQYvQStx4cF205pAfYP5F+7P\/kmB6+pPJ\/a2OKbM=",
       "Microsoft.AspNetCore.Antiforgery.dll": "sha256-GzXQF0Q8WFicXkJ3Vhv8lse1qI+cB5+NC8OvMuw3yhA=",
       "Microsoft.AspNetCore.Authentication.Abstractions.dll": "sha256-mbWffX8UxOrsMFJeZNQJZCO1gvTNaClvS0ddrNnAA7U=",
       "Microsoft.AspNetCore.Authentication.Core.dll": "sha256-vMr6y2PtT\/7eMQHQdMXJrNJYhyRl8wWZIMLkpaqCr\/U=",
@@ -44,7 +44,7 @@
       "Microsoft.AspNetCore.ResponseCaching.Abstractions.dll": "sha256-pg8lvKn1XzmDxA9EDDIJ9b3rz2cpifBuUbaFDtcTuxw=",
       "Microsoft.AspNetCore.Routing.Abstractions.dll": "sha256-xs+CKRXAtubbj6C3ds0P1m7xeJsfkUtIgPE77HNIbRo=",
       "Microsoft.AspNetCore.Routing.dll": "sha256-Rlu\/NmMMYuL\/\/2eQ10e++AUmXAgpH7D+Igij5MdD4s8=",
-      "Microsoft.AspNetCore.WebUtilities.dll": "sha256-nhQO280iI7OH2q086KEh75GaFolA0++HxfL82nj7F74=",
+      "Microsoft.AspNetCore.WebUtilities.dll": "sha256-07Il5apQtE8KYtoZA3\/HTGu2iXQRcvlOPrywQ5Hcb8c=",
       "Microsoft.CodeAnalysis.CSharp.dll": "sha256-rUj8k+fTFk9JDgqAIw0pU7L3Eg2ZQOCvbU7Bfz5NXpc=",
       "Microsoft.CodeAnalysis.dll": "sha256-R4+i8EpkJWlV+WgrgRSi9y9KniLeYP5aFbLYRrbi1ts=",
       "Microsoft.CodeAnalysis.Razor.dll": "sha256-Pd8b569xQYzEtmHlmH30POM40S3fMz+cOI8vTA637Wc=",
@@ -70,7 +70,7 @@
       "Microsoft.Extensions.WebEncoders.dll": "sha256-BoEbeaowzmsvGx+SCCOfYxW8BZuvfRWI523OEEhMF\/g=",
       "Microsoft.JSInterop.dll": "sha256-UZrNHz5G1lQH6Pf4fbnU7PgTjY7f6eim3D5oJPSxLno=",
       "Microsoft.JSInterop.WebAssembly.dll": "sha256-CINf7y9\/MQd41Xogmydycm4rVt+rOdgZAymO8ktk4UE=",
-      "Microsoft.Net.Http.Headers.dll": "sha256-3ka\/URcuxi84edu4FXrvIaA+XRz7PFf8zqkozwRxcuI=",
+      "Microsoft.Net.Http.Headers.dll": "sha256-CAE4e1ZBBzt6eLnVUgY6qwLEbcFZrqZ5FC1QMDMIvLA=",
       "Microsoft.Win32.Registry.dll": "sha256-T\/WNSdjbAYemFRsMZz1eZaJxcCpc+m7NZxWAVdrBmG8=",
       "netstandard.dll": "sha256-fClo0tknoFZEGM9i+bYASrvk6qPwV2XTmv5LWpYzXiA=",
       "Newtonsoft.Json.Bson.dll": "sha256-88VhZtf5Apa75rA\/ZDNWI8MWXtJZSCiPHzFvp03YMn8=",
